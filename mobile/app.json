@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "NutritionLabel X-Ray",
+    "slug": "nutrition-label-xray",
+    "version": "1.0.0",
+    "description": "Privacy-first packaged-food ingredient & nutrition-label analyzer companion: flag ultra-processed additives, hidden sugar aliases, sodium load, NOVA group, and $/g protein. Made by Farbod Yekta.",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#091117"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.clayfolks.nutritionlabelxray"
+    },
+    "android": {
+      "package": "com.clayfolks.nutritionlabelxray",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#091117"
+      }
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    }
+  }
+}
