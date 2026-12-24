@@ -1,0 +1,1139 @@
+{
+  "version": "1.0.0",
+  "dailyLimits": {
+    "sodiumMg": 2300,
+    "addedSugarG": 50,
+    "satFatG": 20
+  },
+  "additives": [
+    {
+      "id": "red-40",
+      "name": "Red 40 (Allura Red AC)",
+      "aliases": [
+        "red 40",
+        "red no. 40",
+        "red no 40",
+        "fd&c red 40",
+        "allura red",
+        "e129"
+      ],
+      "category": "artificial-dye",
+      "severity": "high",
+      "novaImpact": 4,
+      "why": "Petroleum-derived synthetic azo dye linked to hyperactivity sensitivity in children.",
+      "euNote": "EU requires warning label on activity/attention."
+    },
+    {
+      "id": "yellow-5",
+      "name": "Yellow 5 (Tartrazine)",
+      "aliases": [
+        "yellow 5",
+        "yellow no. 5",
+        "yellow no 5",
+        "fd&c yellow 5",
+        "tartrazine",
+        "e102"
+      ],
+      "category": "artificial-dye",
+      "severity": "high",
+      "novaImpact": 4,
+      "why": "Synthetic azo dye associated with allergic reactions and hyperactivity in sensitive individuals.",
+      "euNote": "EU requires hyperactivity warning label."
+    },
+    {
+      "id": "yellow-6",
+      "name": "Yellow 6 (Sunset Yellow)",
+      "aliases": [
+        "yellow 6",
+        "yellow no. 6",
+        "yellow no 6",
+        "fd&c yellow 6",
+        "sunset yellow",
+        "e110"
+      ],
+      "category": "artificial-dye",
+      "severity": "high",
+      "novaImpact": 4,
+      "why": "Synthetic azo dye commonly used in cereals, sodas, and snack coatings.",
+      "euNote": "EU requires hyperactivity warning label."
+    },
+    {
+      "id": "blue-1",
+      "name": "Blue 1 (Brilliant Blue)",
+      "aliases": [
+        "blue 1",
+        "blue no. 1",
+        "blue no 1",
+        "fd&c blue 1",
+        "brilliant blue",
+        "e133"
+      ],
+      "category": "artificial-dye",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Synthetic petroleum-based colorant used in candies, beverages, and baked goods.",
+      "euNote": "Permitted with ADI limits in EU."
+    },
+    {
+      "id": "blue-2",
+      "name": "Blue 2 (Indigo Carmine)",
+      "aliases": [
+        "blue 2",
+        "blue no. 2",
+        "blue no 2",
+        "fd&c blue 2",
+        "indigo carmine",
+        "e132"
+      ],
+      "category": "artificial-dye",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Synthetic dye used in snacks, cereals, and frostings.",
+      "euNote": "Permitted with ADI limits in EU."
+    },
+    {
+      "id": "red-3",
+      "name": "Red 3 (Erythrosine)",
+      "aliases": [
+        "red 3",
+        "red no. 3",
+        "red no 3",
+        "fd&c red 3",
+        "erythrosine",
+        "e127"
+      ],
+      "category": "artificial-dye",
+      "severity": "high",
+      "novaImpact": 4,
+      "why": "Synthetic iodine-containing dye restricted due to thyroid tumor findings in animal studies.",
+      "euNote": "Strictly restricted in EU; FDA phase-out underway."
+    },
+    {
+      "id": "green-3",
+      "name": "Green 3 (Fast Green FCF)",
+      "aliases": [
+        "green 3",
+        "green no. 3",
+        "fast green",
+        "e143"
+      ],
+      "category": "artificial-dye",
+      "severity": "high",
+      "novaImpact": 4,
+      "why": "Synthetic coal-tar-derived dye used in beverages and desserts.",
+      "euNote": "Banned as a food additive in the EU."
+    },
+    {
+      "id": "caramel-color",
+      "name": "Caramel Color (Class III/IV)",
+      "aliases": [
+        "caramel color",
+        "caramel colour",
+        "e150c",
+        "e150d",
+        "sulfite ammonia caramel"
+      ],
+      "category": "artificial-dye",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Ammonia-processed caramel color can contain trace 4-MEI processing byproduct.",
+      "euNote": "Regulated with 4-MEI purity limits."
+    },
+    {
+      "id": "titanium-dioxide",
+      "name": "Titanium Dioxide",
+      "aliases": [
+        "titanium dioxide",
+        "e171"
+      ],
+      "category": "artificial-dye",
+      "severity": "high",
+      "novaImpact": 4,
+      "why": "Whitening nanoparticle pigment used in candies, icings, and dressings.",
+      "euNote": "Banned as a food additive in the EU (2022)."
+    },
+    {
+      "id": "sodium-nitrite",
+      "name": "Sodium Nitrite",
+      "aliases": [
+        "sodium nitrite",
+        "e250"
+      ],
+      "category": "preservative",
+      "severity": "high",
+      "novaImpact": 4,
+      "why": "Curing agent in processed meats that can form nitrosamines under high heat.",
+      "euNote": "Strictly capped in cured meats; WHO links processed meats to colorectal risk."
+    },
+    {
+      "id": "sodium-nitrate",
+      "name": "Sodium Nitrate",
+      "aliases": [
+        "sodium nitrate",
+        "e251"
+      ],
+      "category": "preservative",
+      "severity": "high",
+      "novaImpact": 4,
+      "why": "Converts to nitrite during curing and digestion; marker of ultra-processed meats.",
+      "euNote": "Restricted to specific cured meat and cheese products."
+    },
+    {
+      "id": "potassium-nitrate",
+      "name": "Potassium Nitrate",
+      "aliases": [
+        "potassium nitrate",
+        "e252"
+      ],
+      "category": "preservative",
+      "severity": "high",
+      "novaImpact": 4,
+      "why": "Nitrate curing salt used in salami and deli meats.",
+      "euNote": "Restricted with strict maximum residual limits."
+    },
+    {
+      "id": "tbhq",
+      "name": "TBHQ (tert-Butylhydroquinone)",
+      "aliases": [
+        "tbhq",
+        "tertiary butylhydroquinone",
+        "tert-butylhydroquinone",
+        "e319"
+      ],
+      "category": "preservative",
+      "severity": "high",
+      "novaImpact": 4,
+      "why": "Synthetic petroleum-derived antioxidant used to extend shelf life of fried snacks and oils.",
+      "euNote": "Tightly capped in EU; immune-response concerns in lab studies."
+    },
+    {
+      "id": "bht",
+      "name": "BHT (Butylated Hydroxytoluene)",
+      "aliases": [
+        "bht",
+        "butylated hydroxytoluene",
+        "e321"
+      ],
+      "category": "preservative",
+      "severity": "high",
+      "novaImpact": 4,
+      "why": "Synthetic antioxidant preservative in cereals and snack packaging.",
+      "euNote": "Restricted in several categories; endocrine-disruption debate."
+    },
+    {
+      "id": "bha",
+      "name": "BHA (Butylated Hydroxyanisole)",
+      "aliases": [
+        "bha",
+        "butylated hydroxyanisole",
+        "e320"
+      ],
+      "category": "preservative",
+      "severity": "high",
+      "novaImpact": 4,
+      "why": "Synthetic antioxidant classified as reasonably anticipated to be a human carcinogen by NTP.",
+      "euNote": "Restricted in EU; prohibited in infant foods."
+    },
+    {
+      "id": "sodium-benzoate",
+      "name": "Sodium Benzoate",
+      "aliases": [
+        "sodium benzoate",
+        "e211"
+      ],
+      "category": "preservative",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Acidic beverage preservative that can form trace benzene when combined with vitamin C and heat.",
+      "euNote": "Capped at 150 mg/L in flavored drinks in EU."
+    },
+    {
+      "id": "potassium-benzoate",
+      "name": "Potassium Benzoate",
+      "aliases": [
+        "potassium benzoate",
+        "e212"
+      ],
+      "category": "preservative",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Synthetic preservative in diet sodas and sauces.",
+      "euNote": "Capped in flavored drinks in EU."
+    },
+    {
+      "id": "potassium-sorbate",
+      "name": "Potassium Sorbate",
+      "aliases": [
+        "potassium sorbate",
+        "e202"
+      ],
+      "category": "preservative",
+      "severity": "low",
+      "novaImpact": 3,
+      "why": "Widely used mold and yeast inhibitor in cheeses, dips, and baked goods.",
+      "euNote": "Generally well-tolerated; ADI 11 mg/kg."
+    },
+    {
+      "id": "calcium-propionate",
+      "name": "Calcium Propionate",
+      "aliases": [
+        "calcium propionate",
+        "e282"
+      ],
+      "category": "preservative",
+      "severity": "low",
+      "novaImpact": 3,
+      "why": "Common bread mold inhibitor; generally low toxicity but signals commercial shelf-stable bread.",
+      "euNote": "Permitted in packaged sliced breads."
+    },
+    {
+      "id": "sodium-erythorbate",
+      "name": "Sodium Erythorbate",
+      "aliases": [
+        "sodium erythorbate",
+        "e316"
+      ],
+      "category": "preservative",
+      "severity": "low",
+      "novaImpact": 4,
+      "why": "Curing accelerator paired with nitrites in deli meats and hot dogs.",
+      "euNote": "Permitted antioxidant; indicator of cured processed meat."
+    },
+    {
+      "id": "potassium-bromate",
+      "name": "Potassium Bromate",
+      "aliases": [
+        "potassium bromate",
+        "bromated flour",
+        "e924"
+      ],
+      "category": "preservative",
+      "severity": "high",
+      "novaImpact": 4,
+      "why": "Flour improver classified as a possible human carcinogen (IARC Group 2B).",
+      "euNote": "Banned in EU, UK, Canada, and California."
+    },
+    {
+      "id": "polysorbate-80",
+      "name": "Polysorbate 80",
+      "aliases": [
+        "polysorbate 80",
+        "e433"
+      ],
+      "category": "emulsifier",
+      "severity": "high",
+      "novaImpact": 4,
+      "why": "Synthetic emulsifier shown in animal studies to thin gut mucus layer and alter microbiota.",
+      "euNote": "Restricted to specific food categories in EU."
+    },
+    {
+      "id": "polysorbate-60",
+      "name": "Polysorbate 60",
+      "aliases": [
+        "polysorbate 60",
+        "e435"
+      ],
+      "category": "emulsifier",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Synthetic emulsifier used in baked goods, frostings, and whipped toppings.",
+      "euNote": "Regulated with strict category limits."
+    },
+    {
+      "id": "carboxymethylcellulose",
+      "name": "Carboxymethylcellulose (CMC)",
+      "aliases": [
+        "carboxymethylcellulose",
+        "cellulose gum",
+        "sodium carboxymethyl cellulose",
+        "e466"
+      ],
+      "category": "emulsifier",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Synthetic thickener/emulsifier associated with gut-barrier and microbiome disruption in trials.",
+      "euNote": "Re-evaluated by EFSA; marker of ultra-processed foods."
+    },
+    {
+      "id": "carrageenan",
+      "name": "Carrageenan",
+      "aliases": [
+        "carrageenan",
+        "e407"
+      ],
+      "category": "emulsifier",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Seaweed-derived gelling agent debated for GI inflammation in sensitive individuals.",
+      "euNote": "Prohibited in infant formula in the EU."
+    },
+    {
+      "id": "mono-diglycerides",
+      "name": "Mono- and Diglycerides",
+      "aliases": [
+        "mono- and diglycerides",
+        "mono and diglycerides",
+        "monoglycerides",
+        "diglycerides",
+        "e471"
+      ],
+      "category": "emulsifier",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Industrial fat-derived emulsifiers; hallmark of ultra-processed baked goods and ice cream.",
+      "euNote": "Permitted; observational studies link high intake to CVD risk."
+    },
+    {
+      "id": "datem",
+      "name": "DATEM",
+      "aliases": [
+        "datem",
+        "diacetyl tartaric acid esters",
+        "e472e"
+      ],
+      "category": "emulsifier",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Synthetic dough strengthener in commercial buns, tortillas, and frozen pizza crusts.",
+      "euNote": "Permitted in bakery products."
+    },
+    {
+      "id": "ssl",
+      "name": "Sodium Stearoyl Lactylate (SSL)",
+      "aliases": [
+        "sodium stearoyl lactylate",
+        "e481"
+      ],
+      "category": "emulsifier",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Commercial dough conditioner and emulsifier in packaged breads and crackers.",
+      "euNote": "Permitted with ADI limits."
+    },
+    {
+      "id": "soy-lecithin",
+      "name": "Soy Lecithin",
+      "aliases": [
+        "soy lecithin",
+        "soya lecithin",
+        "e322"
+      ],
+      "category": "emulsifier",
+      "severity": "low",
+      "novaImpact": 3,
+      "why": "Common plant-derived emulsifier in chocolate and protein bars; generally benign.",
+      "euNote": "Widely permitted; soy allergen note."
+    },
+    {
+      "id": "sunflower-lecithin",
+      "name": "Sunflower Lecithin",
+      "aliases": [
+        "sunflower lecithin"
+      ],
+      "category": "emulsifier",
+      "severity": "low",
+      "novaImpact": 3,
+      "why": "Plant-derived emulsifier alternative to soy lecithin; generally low concern.",
+      "euNote": "Widely permitted."
+    },
+    {
+      "id": "pgpr",
+      "name": "PGPR (Polyglycerol Polyricinoleate)",
+      "aliases": [
+        "pgpr",
+        "polyglycerol polyricinoleate",
+        "e476"
+      ],
+      "category": "emulsifier",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Synthetic viscosity reducer replacing cocoa butter in mass-market chocolate coatings.",
+      "euNote": "Capped in cocoa and chocolate products."
+    },
+    {
+      "id": "sorbitan-monostearate",
+      "name": "Sorbitan Monostearate",
+      "aliases": [
+        "sorbitan monostearate",
+        "e491"
+      ],
+      "category": "emulsifier",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Synthetic emulsifier used in icings, fillings, and yeast.",
+      "euNote": "Regulated with ADI limits."
+    },
+    {
+      "id": "methylcellulose",
+      "name": "Methylcellulose",
+      "aliases": [
+        "methylcellulose",
+        "e461"
+      ],
+      "category": "emulsifier",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Chemically modified cellulose binder common in plant-based meat analogs.",
+      "euNote": "Permitted; strong indicator of NOVA 4 formulation."
+    },
+    {
+      "id": "azodicarbonamide",
+      "name": "Azodicarbonamide (ADA)",
+      "aliases": [
+        "azodicarbonamide",
+        "e927a"
+      ],
+      "category": "emulsifier",
+      "severity": "high",
+      "novaImpact": 4,
+      "why": "Flour-bleaching dough conditioner that breaks down into semicarbazide when baked.",
+      "euNote": "Banned as a food additive in the EU and Australia."
+    },
+    {
+      "id": "sodium-tripolyphosphate",
+      "name": "Sodium Phosphates / STPP",
+      "aliases": [
+        "sodium phosphate",
+        "sodium tripolyphosphate",
+        "disodium phosphate",
+        "trisodium phosphate",
+        "e339",
+        "e451"
+      ],
+      "category": "emulsifier",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Inorganic phosphate salts used to retain water in meats and melt processed cheese; excess load stresses kidneys.",
+      "euNote": "EFSA lowered group ADI for phosphates in 2019."
+    },
+    {
+      "id": "aspartame",
+      "name": "Aspartame",
+      "aliases": [
+        "aspartame",
+        "e951"
+      ],
+      "category": "artificial-sweetener",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "High-intensity artificial sweetener classified as IARC Group 2B (possibly carcinogenic) at high intake.",
+      "euNote": "Permitted with PKU warning; ADI 40 mg/kg."
+    },
+    {
+      "id": "sucralose",
+      "name": "Sucralose",
+      "aliases": [
+        "sucralose",
+        "splenda",
+        "e955"
+      ],
+      "category": "artificial-sweetener",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Chlorinated artificial sweetener; studies raise questions on gut microbiota and insulin response.",
+      "euNote": "Permitted; degrades at high baking temperatures."
+    },
+    {
+      "id": "acesulfame-k",
+      "name": "Acesulfame Potassium (Ace-K)",
+      "aliases": [
+        "acesulfame potassium",
+        "acesulfame k",
+        "acesulfame-k",
+        "ace-k",
+        "e950"
+      ],
+      "category": "artificial-sweetener",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Synthetic zero-calorie sweetener often blended with sucralose or aspartame in diet drinks.",
+      "euNote": "Permitted with ADI 9 mg/kg in EU."
+    },
+    {
+      "id": "saccharin",
+      "name": "Saccharin",
+      "aliases": [
+        "saccharin",
+        "sodium saccharin",
+        "e954"
+      ],
+      "category": "artificial-sweetener",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Older synthetic sweetener linked to gut flora shifts in human trials.",
+      "euNote": "Permitted with ADI 5 mg/kg."
+    },
+    {
+      "id": "neotame",
+      "name": "Neotame",
+      "aliases": [
+        "neotame",
+        "e961"
+      ],
+      "category": "artificial-sweetener",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Ultra-potent synthetic derivative of aspartame.",
+      "euNote": "Permitted with low ADI."
+    },
+    {
+      "id": "maltitol",
+      "name": "Maltitol",
+      "aliases": [
+        "maltitol",
+        "maltitol syrup",
+        "e965"
+      ],
+      "category": "artificial-sweetener",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Sugar alcohol in 'low-sugar' protein bars; raises blood glucose more than erythritol and causes GI distress.",
+      "euNote": "Requires laxative warning above 10% in EU."
+    },
+    {
+      "id": "sorbitol",
+      "name": "Sorbitol",
+      "aliases": [
+        "sorbitol",
+        "e420"
+      ],
+      "category": "artificial-sweetener",
+      "severity": "low",
+      "novaImpact": 4,
+      "why": "Sugar alcohol humectant/sweetener that can trigger bloating and osmotic laxative effects.",
+      "euNote": "Requires laxative warning above 10%."
+    },
+    {
+      "id": "erythritol",
+      "name": "Erythritol",
+      "aliases": [
+        "erythritol",
+        "e968"
+      ],
+      "category": "artificial-sweetener",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Sugar alcohol used in keto snacks; recent observational studies flagged platelet-reactivity questions.",
+      "euNote": "Permitted; EFSA re-evaluated ADI in 2023."
+    },
+    {
+      "id": "xylitol",
+      "name": "Xylitol",
+      "aliases": [
+        "xylitol",
+        "e967"
+      ],
+      "category": "artificial-sweetener",
+      "severity": "low",
+      "novaImpact": 4,
+      "why": "Sugar alcohol common in gums and bars; generally well-tolerated in small doses (toxic to dogs).",
+      "euNote": "Requires laxative warning above 10%."
+    },
+    {
+      "id": "stevia-extract",
+      "name": "Stevia / Reb A",
+      "aliases": [
+        "stevia",
+        "steviol glycosides",
+        "reb a",
+        "rebaudioside",
+        "e960"
+      ],
+      "category": "artificial-sweetener",
+      "severity": "low",
+      "novaImpact": 3,
+      "why": "Plant-derived non-nutritive sweetener; low concern though often paired with ultra-processed blends.",
+      "euNote": "Permitted with ADI 4 mg/kg."
+    },
+    {
+      "id": "partially-hydrogenated",
+      "name": "Partially Hydrogenated Oil",
+      "aliases": [
+        "partially hydrogenated",
+        "partially-hydrogenated"
+      ],
+      "category": "trans-fat-marker",
+      "severity": "high",
+      "novaImpact": 4,
+      "why": "Primary source of industrial artificial trans fats, strongly linked to heart disease.",
+      "euNote": "Strictly capped (<2g per 100g fat) in EU; FDA phased out GRAS."
+    },
+    {
+      "id": "hydrogenated-oil",
+      "name": "Fully Hydrogenated Oil / Shortening",
+      "aliases": [
+        "hydrogenated vegetable oil",
+        "hydrogenated palm",
+        "hydrogenated soybean",
+        "hydrogenated cottonseed",
+        "vegetable shortening"
+      ],
+      "category": "trans-fat-marker",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Heavily refined saturated industrial fat used for shelf-stable texture in snacks and frostings.",
+      "euNote": "Marker of ultra-processed formulation."
+    },
+    {
+      "id": "interesterified-fat",
+      "name": "Interesterified Vegetable Oil",
+      "aliases": [
+        "interesterified"
+      ],
+      "category": "trans-fat-marker",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Chemically or enzymatically rearranged industrial fat replacing partially hydrogenated oils.",
+      "euNote": "Permitted; signals NOVA 4 industrial processing."
+    },
+    {
+      "id": "palm-kernel-oil",
+      "name": "Palm Kernel Oil",
+      "aliases": [
+        "palm kernel oil",
+        "fractionated palm kernel"
+      ],
+      "category": "trans-fat-marker",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "High-saturated-fat tropical oil (~80% saturated) common in candy coatings and bars.",
+      "euNote": "Permitted; high saturated fat density."
+    },
+    {
+      "id": "bvo",
+      "name": "Brominated Vegetable Oil (BVO)",
+      "aliases": [
+        "brominated vegetable oil",
+        "bvo"
+      ],
+      "category": "trans-fat-marker",
+      "severity": "high",
+      "novaImpact": 4,
+      "why": "Citrus-soda emulsifier linked to thyroid and neurological accumulation.",
+      "euNote": "Banned in EU, Japan, and revoked by FDA (2024)."
+    },
+    {
+      "id": "cottonseed-oil",
+      "name": "Refined Cottonseed Oil",
+      "aliases": [
+        "cottonseed oil"
+      ],
+      "category": "trans-fat-marker",
+      "severity": "low",
+      "novaImpact": 3,
+      "why": "Heavily refined industrial seed oil used in fried snacks and baked goods.",
+      "euNote": "Permitted; common in ultra-processed snacks."
+    },
+    {
+      "id": "msg",
+      "name": "Monosodium Glutamate (MSG)",
+      "aliases": [
+        "monosodium glutamate",
+        "msg",
+        "e621"
+      ],
+      "category": "flavor-enhancer",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Umami flavor enhancer used in instant noodles and savory snacks to drive hyper-palatability.",
+      "euNote": "Permitted with ADI 30 mg/kg; NOVA 4 marker."
+    },
+    {
+      "id": "disodium-inosinate",
+      "name": "Disodium Inosinate",
+      "aliases": [
+        "disodium inosinate",
+        "e631"
+      ],
+      "category": "flavor-enhancer",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Synergistic umami flavor enhancer paired with MSG in chips and ramen.",
+      "euNote": "Permitted; signals hyper-palatable NOVA 4 seasoning."
+    },
+    {
+      "id": "disodium-guanylate",
+      "name": "Disodium Guanylate",
+      "aliases": [
+        "disodium guanylate",
+        "e627"
+      ],
+      "category": "flavor-enhancer",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Nucleotide flavor enhancer used alongside MSG in savory snacks.",
+      "euNote": "Permitted; NOVA 4 marker."
+    },
+    {
+      "id": "hydrolyzed-protein",
+      "name": "Hydrolyzed Vegetable / Soy Protein",
+      "aliases": [
+        "hydrolyzed vegetable protein",
+        "hydrolyzed soy protein",
+        "hydrolyzed corn protein",
+        "hydrolyzed wheat protein"
+      ],
+      "category": "flavor-enhancer",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Chemically broken-down protein rich in free glutamates used as savory flavor booster.",
+      "euNote": "Indicator of NOVA 4 industrial seasoning."
+    },
+    {
+      "id": "yeast-extract",
+      "name": "Autolyzed Yeast Extract",
+      "aliases": [
+        "yeast extract",
+        "autolyzed yeast"
+      ],
+      "category": "flavor-enhancer",
+      "severity": "low",
+      "novaImpact": 4,
+      "why": "Savory glutamate-rich flavoring common in soups, snacks, and plant-based meats.",
+      "euNote": "Permitted; NOVA 4 formulation marker."
+    },
+    {
+      "id": "artificial-flavor",
+      "name": "Artificial Flavor",
+      "aliases": [
+        "artificial flavor",
+        "artificial flavour",
+        "artificial butter flavor",
+        "artificial flavors"
+      ],
+      "category": "flavor-enhancer",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Synthetic aroma compounds engineered for intense flavor without whole-food ingredients.",
+      "euNote": "Classic NOVA 4 ultra-processed indicator."
+    },
+    {
+      "id": "soy-protein-isolate",
+      "name": "Soy / Pea Protein Isolate",
+      "aliases": [
+        "soy protein isolate",
+        "isolated soy protein",
+        "pea protein isolate",
+        "whey protein isolate"
+      ],
+      "category": "flavor-enhancer",
+      "severity": "low",
+      "novaImpact": 4,
+      "why": "Industrially fractionated protein powder; useful for protein density but marks NOVA 4 formulation.",
+      "euNote": "Widely permitted."
+    },
+    {
+      "id": "modified-food-starch",
+      "name": "Modified Food Starch",
+      "aliases": [
+        "modified food starch",
+        "modified corn starch",
+        "modified tapioca starch",
+        "modified starch"
+      ],
+      "category": "thickener-stabilizer",
+      "severity": "low",
+      "novaImpact": 4,
+      "why": "Chemically or physically altered starch used for freeze-thaw stability in sauces and frozen meals.",
+      "euNote": "Permitted; NOVA 4 industrial ingredient."
+    },
+    {
+      "id": "xanthan-gum",
+      "name": "Xanthan Gum",
+      "aliases": [
+        "xanthan gum",
+        "e415"
+      ],
+      "category": "thickener-stabilizer",
+      "severity": "low",
+      "novaImpact": 3,
+      "why": "Fermentation-derived thickener in dressings and gluten-free foods; generally well-tolerated.",
+      "euNote": "Widely permitted."
+    },
+    {
+      "id": "guar-gum",
+      "name": "Guar Gum",
+      "aliases": [
+        "guar gum",
+        "e412"
+      ],
+      "category": "thickener-stabilizer",
+      "severity": "low",
+      "novaImpact": 3,
+      "why": "Legume-derived soluble fiber thickener; generally low concern.",
+      "euNote": "Widely permitted."
+    },
+    {
+      "id": "silicon-dioxide",
+      "name": "Silicon Dioxide",
+      "aliases": [
+        "silicon dioxide",
+        "e551"
+      ],
+      "category": "thickener-stabilizer",
+      "severity": "low",
+      "novaImpact": 3,
+      "why": "Anti-caking agent in powdered mixes and shredded cheeses.",
+      "euNote": "EFSA reviewing nanoparticle fraction."
+    },
+    {
+      "id": "sodium-aluminosilicate",
+      "name": "Sodium Aluminosilicate",
+      "aliases": [
+        "sodium aluminosilicate",
+        "sodium aluminum phosphate",
+        "e554",
+        "e541"
+      ],
+      "category": "thickener-stabilizer",
+      "severity": "moderate",
+      "novaImpact": 4,
+      "why": "Aluminum-containing anti-caking or leavening agent in baking mixes and creamers.",
+      "euNote": "Strict aluminum intake limits in EU."
+    },
+    {
+      "id": "propyl-gallate",
+      "name": "Propyl Gallate",
+      "aliases": [
+        "propyl gallate",
+        "e310"
+      ],
+      "category": "preservative",
+      "severity": "high",
+      "novaImpact": 4,
+      "why": "Synthetic antioxidant often paired with BHA/BHT in microwave popcorn and meats.",
+      "euNote": "Capped with low ADI; endocrine-activity concerns."
+    }
+  ],
+  "sugarAliases": [
+    "high fructose corn syrup",
+    "hfcs",
+    "corn syrup",
+    "corn syrup solids",
+    "maltodextrin",
+    "dextrose",
+    "sucrose",
+    "fructose",
+    "glucose",
+    "glucose syrup",
+    "maltose",
+    "evaporated cane juice",
+    "cane sugar",
+    "raw cane sugar",
+    "brown sugar",
+    "invert sugar",
+    "brown rice syrup",
+    "rice syrup",
+    "agave nectar",
+    "agave syrup",
+    "maple syrup",
+    "honey",
+    "molasses",
+    "treacle",
+    "barley malt",
+    "barley malt extract",
+    "malt syrup",
+    "fruit juice concentrate",
+    "apple juice concentrate",
+    "grape juice concentrate",
+    "date syrup",
+    "coconut sugar",
+    "turbinado sugar",
+    "demerara sugar",
+    "galactose",
+    "crystalline fructose",
+    "sugar"
+  ],
+  "presets": [
+    {
+      "id": "greek-yogurt",
+      "name": "Plain Greek Yogurt (0% Fat)",
+      "brand": "Whole-Food Benchmark",
+      "tier": "free",
+      "priceUsd": 5.49,
+      "servingSize": "170g (3/4 cup)",
+      "servingsPerContainer": 5,
+      "calories": 90,
+      "proteinG": 18,
+      "carbsG": 5,
+      "totalSugarG": 4,
+      "addedSugarG": 0,
+      "fiberG": 0,
+      "fatG": 0,
+      "satFatG": 0,
+      "sodiumMg": 60,
+      "ingredients": "Cultured Grade A Nonfat Milk, Live and Active Cultures (S. Thermophilus, L. Bulgaricus, L. Acidophilus, Bifidus, L. Casei)."
+    },
+    {
+      "id": "frosted-cereal",
+      "name": "Frosted Berry Crunch Cereal",
+      "brand": "Breakfast Aisle",
+      "tier": "free",
+      "priceUsd": 4.99,
+      "servingSize": "39g (1 cup)",
+      "servingsPerContainer": 9,
+      "calories": 150,
+      "proteinG": 2,
+      "carbsG": 34,
+      "totalSugarG": 14,
+      "addedSugarG": 14,
+      "fiberG": 1,
+      "fatG": 1.5,
+      "satFatG": 0,
+      "sodiumMg": 210,
+      "ingredients": "Milled Corn, Sugar, High Fructose Corn Syrup, Maltodextrin, Salt, Vegetable Oil, Artificial Flavor, Red 40, Blue 1, Yellow 6, BHT for freshness, Reduced Iron, Niacinamide."
+    },
+    {
+      "id": "instant-ramen",
+      "name": "Spicy Beef Instant Ramen Cup",
+      "brand": "Quick Pantry",
+      "tier": "free",
+      "priceUsd": 1.49,
+      "servingSize": "64g (1 cup)",
+      "servingsPerContainer": 1,
+      "calories": 290,
+      "proteinG": 6,
+      "carbsG": 39,
+      "totalSugarG": 3,
+      "addedSugarG": 2,
+      "fiberG": 2,
+      "fatG": 12,
+      "satFatG": 6,
+      "sodiumMg": 1480,
+      "ingredients": "Enriched Wheat Flour, Palm Oil, Salt, Maltodextrin, Monosodium Glutamate, Autolyzed Yeast Extract, Hydrolyzed Soy Protein, Caramel Color, Disodium Inosinate, Disodium Guanylate, Dextrose, Sodium Tripolyphosphate, TBHQ, Artificial Flavor."
+    },
+    {
+      "id": "protein-bar",
+      "name": "Chocolate Fudge Protein Bar",
+      "brand": "Gym Grab-and-Go",
+      "tier": "free",
+      "priceUsd": 2.79,
+      "servingSize": "60g (1 bar)",
+      "servingsPerContainer": 1,
+      "calories": 210,
+      "proteinG": 20,
+      "carbsG": 22,
+      "totalSugarG": 2,
+      "addedSugarG": 0,
+      "fiberG": 7,
+      "fatG": 8,
+      "satFatG": 4.5,
+      "sodiumMg": 240,
+      "ingredients": "Whey Protein Isolate, Maltitol Syrup, Palm Kernel Oil, Polydextrose, Cocoa Powder, Soy Lecithin, Glycerine, Natural and Artificial Flavor, Sucralose, Acesulfame Potassium, Salt."
+    },
+    {
+      "id": "deli-turkey",
+      "name": "Smoked Deli Turkey Slices",
+      "brand": "Cold Cuts",
+      "tier": "pro",
+      "priceUsd": 6.49,
+      "servingSize": "56g (2 oz)",
+      "servingsPerContainer": 4,
+      "calories": 60,
+      "proteinG": 11,
+      "carbsG": 2,
+      "totalSugarG": 1,
+      "addedSugarG": 1,
+      "fiberG": 0,
+      "fatG": 1,
+      "satFatG": 0,
+      "sodiumMg": 580,
+      "ingredients": "Turkey Breast, Water, Salt, Dextrose, Modified Food Starch, Sodium Phosphate, Sodium Erythorbate, Sodium Nitrite, Smoke Flavor."
+    },
+    {
+      "id": "plant-burger",
+      "name": "Plant-Based Sizzle Burger Patty",
+      "brand": "Frozen Meatless",
+      "tier": "pro",
+      "priceUsd": 5.99,
+      "servingSize": "113g (1 patty)",
+      "servingsPerContainer": 2,
+      "calories": 240,
+      "proteinG": 19,
+      "carbsG": 9,
+      "totalSugarG": 0,
+      "addedSugarG": 0,
+      "fiberG": 3,
+      "fatG": 14,
+      "satFatG": 5,
+      "sodiumMg": 390,
+      "ingredients": "Water, Pea Protein Isolate, Expeller-Pressed Canola Oil, Refined Coconut Oil, Methylcellulose, Yeast Extract, Modified Food Starch, Maltodextrin, Caramel Color, Artificial Flavor, Salt."
+    },
+    {
+      "id": "diet-soda",
+      "name": "Zero-Sugar Citrus Fizz Soda",
+      "brand": "Beverage Aisle",
+      "tier": "pro",
+      "priceUsd": 2.29,
+      "servingSize": "355mL (1 can)",
+      "servingsPerContainer": 1,
+      "calories": 0,
+      "proteinG": 0,
+      "carbsG": 0,
+      "totalSugarG": 0,
+      "addedSugarG": 0,
+      "fiberG": 0,
+      "fatG": 0,
+      "satFatG": 0,
+      "sodiumMg": 45,
+      "ingredients": "Carbonated Water, Citric Acid, Sodium Benzoate, Aspartame, Acesulfame Potassium, Potassium Benzoate, Yellow 5, Artificial Flavor, Brominated Vegetable Oil."
+    },
+    {
+      "id": "microwave-popcorn",
+      "name": "Movie Butter Microwave Popcorn",
+      "brand": "Snack Aisle",
+      "tier": "pro",
+      "priceUsd": 4.49,
+      "servingSize": "33g (1/3 bag)",
+      "servingsPerContainer": 9,
+      "calories": 170,
+      "proteinG": 2,
+      "carbsG": 18,
+      "totalSugarG": 0,
+      "addedSugarG": 0,
+      "fiberG": 3,
+      "fatG": 11,
+      "satFatG": 5,
+      "sodiumMg": 340,
+      "ingredients": "Popcorn, Palm Oil, Partially Hydrogenated Soybean Oil, Salt, Artificial Butter Flavor, TBHQ, Propyl Gallate, Annatto."
+    },
+    {
+      "id": "rolled-oats",
+      "name": "Organic Whole Rolled Oats",
+      "brand": "Pantry Staple",
+      "tier": "pro",
+      "priceUsd": 4.99,
+      "servingSize": "40g (1/2 cup)",
+      "servingsPerContainer": 22,
+      "calories": 150,
+      "proteinG": 5,
+      "carbsG": 27,
+      "totalSugarG": 1,
+      "addedSugarG": 0,
+      "fiberG": 4,
+      "fatG": 3,
+      "satFatG": 0.5,
+      "sodiumMg": 0,
+      "ingredients": "Organic Whole Grain Rolled Oats."
+    },
+    {
+      "id": "frozen-pizza",
+      "name": "Rising Crust Pepperoni Pizza",
+      "brand": "Freezer Aisle",
+      "tier": "pro",
+      "priceUsd": 7.49,
+      "servingSize": "136g (1/5 pizza)",
+      "servingsPerContainer": 5,
+      "calories": 340,
+      "proteinG": 14,
+      "carbsG": 39,
+      "totalSugarG": 5,
+      "addedSugarG": 3,
+      "fiberG": 2,
+      "fatG": 14,
+      "satFatG": 6.5,
+      "sodiumMg": 820,
+      "ingredients": "Enriched Flour, Water, Low-Moisture Mozzarella, Pepperoni (Pork, Beef, Salt, Dextrose, Sodium Nitrite, BHA, BHT), Tomato Paste, Sugar, Soybean Oil, DATEM, Sodium Stearoyl Lactylate, Modified Food Starch, Mono- and Diglycerides, Carboxymethylcellulose."
+    }
+  ]
+}
