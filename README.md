@@ -22,7 +22,7 @@ A fast, privacy-first **packaged-food ingredient & nutrition-label analyzer** th
 
 ## Free vs. Pro
 
-| Capability | Free | Pro ([All-Access Pass — $29.99](https://payhip.com/b/DQT94)) |
+| Capability | Free | Pro ([NutritionLabel X-Ray Pro — $4.99](https://payhip.com/b/Ux9pM)) |
 | --- | --- | --- |
 | 4 Starter Food Presets + Instant Ingredient &amp; Macro X-Ray | Included | Included |
 | Inline Additive &amp; Hidden Sugar Highlighter + Protein $/g | Included | Included |
@@ -31,7 +31,7 @@ A fast, privacy-first **packaged-food ingredient & nutrition-label analyzer** th
 | Searchable 64-Additive Encyclopedia | — | Included |
 | Saved Pantry Tracker + CSV / JSON Report Export | — | Included |
 
-Unlock Pro with the **[ClayFolks All-Access Pass ($29.99)](https://payhip.com/b/DQT94)** — one key unlocks every ClayFolks app offline.
+Unlock Pro with the **[$4.99 NutritionLabel X-Ray Pro License](https://payhip.com/b/Ux9pM)**. You can also get [ClayFolks Bundle 2 (10 New Apps, $24.99)](https://payhip.com/b/SZ2GI) or the **[ClayFolks All-Access Pass ($29.99)](https://payhip.com/b/DQT94)**, whose one key unlocks every ClayFolks app offline.
 
 ## Quick Start & REST API
 
